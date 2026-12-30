@@ -1,138 +1,756 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Vijaykumar Ingle | AI & Cloud Tech Consultant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vijaykumar Ingle — Principal Software Engineer &amp; AI Systems Architect</title>
+  <meta name="description" content="Portfolio of Vijaykumar Ingle, Principal Software Engineer at Ingram Micro specializing in AI agents, enterprise cloud architecture, RAG gateways, Dynamics 365, and Power Platform.">
+  <meta name="author" content="Vijaykumar Ingle">
+  <link rel="canonical" href="https://vijaykumaringle.github.io/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vijaykumaringle.github.io/">
+  <meta property="og:title" content="Vijaykumar Ingle — Principal Software Engineer &amp; AI Systems Architect">
+  <meta property="og:description" content="Building AI systems and enterprise platforms that automate real business operations. Based in Pune, India.">
+  <meta property="og:image" content="https://vijaykumaringle.github.io/assets/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@___vijaykumar">
+  <meta name="twitter:title" content="Vijaykumar Ingle — AI &amp; Cloud Systems Architect">
+  <meta name="twitter:description" content="Building AI systems and enterprise platforms that automate real business operations.">
+  <meta name="twitter:image" content="https://vijaykumaringle.github.io/assets/profile.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/profile.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('vi-portfolio-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="assets/profile.png">
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vijaykumar Ingle",
+      "url": "https://vijaykumaringle.github.io/",
+      "image": "https://vijaykumaringle.github.io/assets/profile.jpg",
+      "jobTitle": "Principal, Software Development",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Ingram Micro"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pune",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/vijaykumaringle",
+        "https://www.linkedin.com/in/vijaykumaringle/",
+        "https://x.com/___vijaykumar",
+        "https://vingtech.in"
+      ]
+    }
+  </script>
 </head>
 <body>
-  <!-- Quick Navigation -->
-  <nav class="quicknav">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#certifications">Certs</a>
-    <a href="#projects">Projects</a>
-    <a href="#recommendations">Recommendations</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="ambient-wash" aria-hidden="true"></div>
 
-  <!-- Hero / Landing Section -->
-  <header class="hero">
-    <div class="container">
-      <div class="avatar">
-        <img src="assets/profile.png" alt="Vijaykumar Ingle">
-      </div>
-      <h1>Vijaykumar Ingle</h1>
-      <h2>AI & Cloud Tech Consultant</h2>
-      <p class="tagline">
-        Microsoft Certified (x7) • GCP Certified • CSM®<br>
-        Transforming Businesses with the Power of AI, Cloud, & Enterprise Platforms<br>
-        Pune, India
-      </p>
-      <div class="social-links">
-        <a href="https://github.com/vijaykumaringle" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/vijaykumaringle/" target="_blank">LinkedIn</a>
-        <a href="mailto:vijaykumar.ingle01@gmail.com">Email</a>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home">
+        <span class="brand-mark" aria-hidden="true">VI<span class="brand-dot">.</span></span>
+        <span>Vijaykumar Ingle</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light theme"
+          title="Switch to light theme"
+        >
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- About Section -->
-  <section class="about" id="about">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>
-        I'm a technology consultant passionate about digital transformation, specializing in AI, Cloud, and enterprise platforms. With hands-on experience across Azure, GCP, Dynamics 365, Power Platform, and more, I help global organizations implement scalable, future-ready solutions. My agile mindset, certifications, and cross-functional teamwork enable business impact at scale across 20+ countries.
-      </p>
-    </div>
-  </section>
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#about">About <span aria-hidden="true">→</span></a>
+    <a href="#work">Selected Work <span aria-hidden="true">→</span></a>
+    <a href="#experience">Experience <span aria-hidden="true">→</span></a>
+    <a href="#capabilities">Capabilities <span aria-hidden="true">→</span></a>
+    <a href="#contact">Contact <span aria-hidden="true">→</span></a>
+  </nav>
 
-  <!-- Experience Section -->
-  <section class="experience" id="experience">
-    <div class="container">
-      <h2>Professional Experience</h2>
-      <ul>
-        <li>
-          <span class="role">Principal, Software Development</span><span class="org">Ingram Micro</span>
-          <span class="period">Jan 2025 – Present</span>
-          <p>Leading associate-facing enterprise platform delivery, managing user management, homepages, and core modules for a tech distribution leader.</p>
-        </li>
-        <li>
-          <span class="role">Sr Professional, Software Development</span><span class="org">Ingram Micro</span>
-          <span class="period">May 2023 – Dec 2024</span>
-          <p>Dynamics 365 CRM rollout for Sales and CS, implementation analyst & Scrum Master.</p>
-        </li>
-        <li>
-          <span class="role">Associate System Analyst</span><span class="org">Ingram Micro</span>
-          <span class="period">Jul 2021 – May 2023</span>
-          <p>Rollouts across D365 CS, SharePoint Online modernization, Power Platform CoE governance, and global process automation.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">Principal Software Engineer · AI &amp; Cloud</p>
+            <h1 class="hero-title">Vijaykumar Ingle</h1>
+            <p class="hero-lead">
+              Designing <em>AI-native systems</em> and enterprise platforms that automate real business operations at global scale.
+            </p>
+            <div class="hero-meta">
+              <span>Pune, India</span>
+              <span class="sep" aria-hidden="true"></span>
+              <span>Ingram Micro</span>
+              <span class="sep" aria-hidden="true"></span>
+              <span>8+ Years Shipping</span>
+            </div>
 
-  <!-- Skills Section -->
-  <section class="skills" id="skills">
-    <div class="container">
-      <h2>Skills</h2>
-      <div class="skill-list">
-        <span>AI Agents</span><span>Agentic AI</span><span>Azure</span><span>GCP</span>
-        <span>Dynamics 365</span><span>Power Platform</span><span>M365</span><span>SharePoint</span>
-        <span>Agile, SAFe, Scrum</span><span>Node.js</span><span>REST API</span>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary" id="cta-work">
+                Explore Selected Work
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary" id="cta-contact">Get in Touch</a>
+            </div>
+
+            <div class="hero-socials">
+              <a class="social-link" href="https://github.com/vijaykumaringle" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.62-2.81 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/>
+                </svg>
+                GitHub
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/vijaykumaringle/" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+                </svg>
+                LinkedIn
+              </a>
+              <a class="social-link" href="https://x.com/___vijaykumar" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/>
+                </svg>
+                X / Twitter
+              </a>
+              <a class="social-link" href="mailto:vijaykumar.ingle01@gmail.com">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-10 6L2 7"/>
+                </svg>
+                Email
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-portrait">
+            <div class="portrait-frame">
+              <img src="assets/profile.jpg" alt="Illustrated portrait of Vijaykumar Ingle" width="460" height="460" fetchpriority="high">
+              <figcaption class="portrait-caption">
+                <strong>MS Certified ×7 · GCP ACE</strong>
+                <span>CSM®</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+
+        <!-- Key Metrics Strip -->
+        <div class="metrics-strip reveal" aria-label="Career highlights">
+          <div class="metric">
+            <span class="metric-value">8+</span>
+            <span class="metric-label">Years in Enterprise Software</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">20+</span>
+            <span class="metric-label">Countries Served Globally</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">7×</span>
+            <span class="metric-label">Microsoft Certified</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value" id="metric-repos">30</span>
+            <span class="metric-label">Public GitHub Repositories</span>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Certifications Section -->
-  <section class="certifications" id="certifications">
-    <div class="container">
-      <h2>Certifications</h2>
-      <ul>
-        <li>Multi AI Agent Systems with crewAI – DeepLearning.AI (2025)</li>
-        <li>Google Associate Cloud Engineer (2024–2027)</li>
-        <li>Microsoft Certified: Power Platform, Dynamics 365 Family (x7)</li>
-        <li>Certified Scrum Master (CSM®)</li>
-      </ul>
-    </div>
-  </section>
+    <!-- About & Principles -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-split">
+          <div class="section-rail reveal">
+            <span class="section-index">01 / About</span>
+            <h2 class="section-title">Systems built for real work</h2>
+            <p class="section-subtitle">Enterprise architecture meets applied AI engineering.</p>
+          </div>
 
-  <!-- Projects Section -->
-  <section class="projects" id="projects">
-    <div class="container">
-      <h2>Featured Projects</h2>
-      <ul>
-        <li>
-          <h3>Test</h3>
-          <p>Test</p>
-        </li>
-        
-      </ul>
-      <p>…and many more on <a href="https://github.com/vijaykumaringle" target="_blank">GitHub</a></p>
-    </div>
-  </section>
+          <div class="reveal">
+            <div class="about-prose">
+              <p>
+                I'm a <strong>Principal Software Engineer</strong> based in Pune, India, with over eight years of experience designing enterprise platforms, cloud architectures, and intelligent automation across global organizations.
+              </p>
+              <p>
+                My foundation spans the <strong>Microsoft ecosystem</strong> (Azure, Dynamics 365, Power Platform, SharePoint) and <strong>Google Cloud</strong>. Today, my focus is firmly on <strong>AI-native engineering</strong>—building policy-aware LLM gateways, hybrid RAG pipelines, multi-agent systems, and workflow copilots that integrate cleanly into day-to-day business operations.
+              </p>
+            </div>
 
-  <!-- Recommendations -->
-  <section class="recommendations" id="recommendations">
-    <div class="container">
-      <h2>Recommendations</h2>
-      <blockquote>Test</blockquote>
-      <blockquote>Test2</blockquote>
-    </div>
-  </section>
+            <ol class="principles-list" aria-label="Engineering principles">
+              <li class="principle-row">
+                <span class="principle-num">01</span>
+                <span class="principle-title">Products over demos</span>
+                <span class="principle-desc">Build resilient software designed for real users, security boundaries, and production observability—not one-off prototypes.</span>
+              </li>
+              <li class="principle-row">
+                <span class="principle-num">02</span>
+                <span class="principle-title">Business problems first</span>
+                <span class="principle-desc">Clarity of outcome beats technical novelty. Simplicity scales far better than unnecessary architectural complexity.</span>
+              </li>
+              <li class="principle-row">
+                <span class="principle-num">03</span>
+                <span class="principle-title">Workflow-native AI</span>
+                <span class="principle-desc">AI delivers lasting value when embedded directly into the CRMs, messaging channels, and operational tools teams already trust.</span>
+              </li>
+              <li class="principle-row">
+                <span class="principle-num">04</span>
+                <span class="principle-title">Automation with guardrails</span>
+                <span class="principle-desc">Eliminate repetitive manual work while keeping DLP controls, human-in-the-loop review, and auditability front and center.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Contact -->
-  <footer class="footer" id="contact">
-    <div class="container">
-      <h2>Contact Me</h2>
-      <p>Email: <a href="mailto:vijaykumar.ingle01@gmail.com">vijaykumar.ingle01@gmail.com</a></p>
-      <p>Connect on <a href="https://www.linkedin.com/in/vijaykumaringle/" target="_blank">LinkedIn</a> | <a href="https://github.com/vijaykumaringle" target="_blank">GitHub</a></p>
-      <p>© 2025 Vijaykumar Ingle</p>
-    </div>
-  </footer>
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-index">02 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" id="filter-all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" id="filter-ai">AI &amp; Agents</button>
+            <button type="button" class="filter-btn" data-filter="devtools" aria-pressed="false" id="filter-devtools">Developer Tools</button>
+            <button type="button" class="filter-btn" data-filter="enterprise" aria-pressed="false" id="filter-enterprise">Enterprise</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Flagship Project -->
+          <article class="project-card is-featured reveal" data-category="ai">
+            <div>
+              <div class="project-meta">
+                <span class="project-kind"><span class="lang-dot" data-lang="python"></span>Featured · AI Infrastructure</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/vijaykumaringle/Context_Injection_Gateway" target="_blank" rel="noopener noreferrer">
+                  Context Injection Gateway
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="project-desc">
+                An enterprise reverse proxy middleware sitting between applications and LLMs—intercepting outbound requests to enforce DLP/PII masking, block adversarial prompts, and inject role-restricted hybrid RAG context prior to model inference.
+              </p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">ChromaDB</span>
+                  <span class="tag">BM25 + Reranker</span>
+                  <span class="tag">Prometheus</span>
+                </div>
+              </div>
+            </div>
+            <ul class="project-highlights">
+              <li>
+                <strong>Security Interceptors</strong>
+                Real-time regex PII redaction with restoration and local DistilBERT jailbreak guardrails.
+              </li>
+              <li>
+                <strong>Hybrid Retrieval &amp; Cache</strong>
+                Vector + BM25 search fused with RRF, cross-encoder reranking, and TTL semantic caching.
+              </li>
+              <li>
+                <strong>Resilient Routing</strong>
+                Auto-failover between primary and fallback models with tiered token quotas and metrics.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="python"></span>AI &amp; Agents</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/aac-sales-agent" target="_blank" rel="noopener noreferrer">
+                AAC Sales Agent
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              Channel-agnostic FastAPI service capturing structured manufacturing sales enquiries across WhatsApp, phone, and web adapters with SQLite persistence for human quotation review.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="devtools">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="typescript"></span>Developer Tools</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/SA-code-vizualizer" target="_blank" rel="noopener noreferrer">
+                SA Code Visualizer
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              VS Code extension that scans multi-language workspaces and renders interactive dependency network graphs with language-aware node clustering and JSON graph export.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">TypeScript</span>
+                <span class="tag">VS Code API</span>
+                <span class="tag">Graph UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-category="devtools">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="javascript"></span>Developer Tools</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/SQL-Query-Visualizer-Explainer" target="_blank" rel="noopener noreferrer">
+                SQL Query Visualizer &amp; Explainer
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              Chrome Manifest V3 extension that detects SQL inside GitHub and Bitbucket PRs or docs, rendering plain-English explanations and Mermaid schema relationship graphs.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Chrome MV3</span>
+                <span class="tag">Mermaid</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" data-category="devtools">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="typescript"></span>Developer Tools</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/project-stats-extension" target="_blank" rel="noopener noreferrer">
+                Project Stats Analyzer
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              VS Code extension analyzing codebase health across languages—line breakdowns, comment-to-code ratios, function and class density, extension mix, and largest files.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">TypeScript</span>
+                <span class="tag">VS Code API</span>
+                <span class="tag">Static Analysis</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="typescript"></span>AI &amp; Agents</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/Business-Growth-Planner" target="_blank" rel="noopener noreferrer">
+                Business Growth Planner
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              AI-powered strategic planner that transforms concise business inputs into structured growth reports with prioritized operational focus areas and actionable steps.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Gemini API</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="python"></span>AI &amp; Agents</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/AI-Agents-with-BrowserUse" target="_blank" rel="noopener noreferrer">
+                AI Agents with BrowserUse
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              Four-agent intelligence pipeline using Gemini and browser automation to gather AI ecosystem news, assess industry impact, and output HTML and JSON briefings.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Gemini</span>
+                <span class="tag">BrowserUse</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="python"></span>AI &amp; Agents</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/agent-development-kit-dev" target="_blank" rel="noopener noreferrer">
+                Google ADK &amp; CrewAI Lab
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              Multi-agent blueprints exploring Google Agent Development Kit (ADK), MCP tool integrations for Google Drive, and CrewAI-powered personalized learning assistants.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Google ADK</span>
+                <span class="tag">MCP</span>
+              </div>
+              <a class="project-secondary-link" href="https://github.com/vijaykumaringle/Agents-with-crewai" target="_blank" rel="noopener noreferrer">CrewAI repo ↗</a>
+            </div>
+          </article>
+
+          <!-- Project 9 -->
+          <article class="project-card reveal" data-category="enterprise">
+            <div class="project-meta">
+              <span class="project-kind"><span class="lang-dot" data-lang="typescript"></span>Enterprise</span>
+              <span>2021</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://github.com/vijaykumaringle/SharePoint-Framework-SPFx" target="_blank" rel="noopener noreferrer">
+                SharePoint Framework (SPFx) Kit
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </a>
+            </h3>
+            <p class="project-desc">
+              Collection of SharePoint Framework client-side web parts built with React, TypeScript, and Fluent UI for modern Microsoft 365 intranet portals.
+            </p>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+                <span class="tag">SPFx</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-footer reveal">
+          <span id="work-count">Showing 9 selected projects</span>
+          <a class="inline-arrow-link" href="https://github.com/vijaykumaringle?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Browse all repositories on GitHub
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-split">
+          <div class="section-rail reveal">
+            <span class="section-index">03 / Experience</span>
+            <h2 class="section-title">Career &amp; Credentials</h2>
+            <p class="section-subtitle">Leading global enterprise platform delivery and cloud modernization.</p>
+          </div>
+
+          <div class="reveal">
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-period">Jan 2025 – Present</div>
+                <div>
+                  <h3 class="timeline-role">Principal, Software Development</h3>
+                  <span class="timeline-org">Ingram Micro</span>
+                  <p class="timeline-desc">
+                    Leading associate-facing enterprise platform delivery—owning user management, portal homepages, and core shared modules for a global technology distribution leader.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">May 2023 – Dec 2024</div>
+                <div>
+                  <h3 class="timeline-role">Sr. Professional, Software Development</h3>
+                  <span class="timeline-org">Ingram Micro</span>
+                  <p class="timeline-desc">
+                    Delivered Dynamics 365 CRM rollouts across Sales and Customer Service organizations, serving as implementation analyst and Scrum Master for distributed delivery teams.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">Jul 2021 – May 2023</div>
+                <div>
+                  <h3 class="timeline-role">Associate System Analyst</h3>
+                  <span class="timeline-org">Ingram Micro</span>
+                  <p class="timeline-desc">
+                    Executed Dynamics 365 Customer Service deployments, SharePoint Online modernization, Power Platform CoE governance, and global process automation across 20+ countries.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <h3 class="subsection-label">Certifications</h3>
+            <ul class="cert-table">
+              <li class="cert-row">
+                <span class="cert-year">2025</span>
+                <span class="cert-name">Multi AI Agent Systems with crewAI</span>
+                <span class="cert-issuer">DeepLearning.AI</span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-year">2024 – 2027</span>
+                <span class="cert-name">Google Cloud Associate Cloud Engineer</span>
+                <span class="cert-issuer">Google Cloud</span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-year">7× Certified</span>
+                <span class="cert-name">Power Platform &amp; Dynamics 365 Specialist</span>
+                <span class="cert-issuer">Microsoft</span>
+              </li>
+              <li class="cert-row">
+                <span class="cert-year">Active</span>
+                <span class="cert-name">Certified Scrum Master (CSM®)</span>
+                <span class="cert-issuer">Scrum Alliance</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-split">
+          <div class="section-rail reveal">
+            <span class="section-index">04 / Capabilities</span>
+            <h2 class="section-title">Technical Stack</h2>
+            <p class="section-subtitle">Tools and platforms I reach for in production.</p>
+          </div>
+
+          <div class="capabilities-grid reveal">
+            <div class="cap-group">
+              <h3>AI &amp; Agentic Systems</h3>
+              <ul class="cap-list">
+                <li><span>Multi-Agent Orchestration</span><span class="cap-note">LangGraph · CrewAI · ADK</span></li>
+                <li><span>Hybrid RAG &amp; Retrieval</span><span class="cap-note">ChromaDB · BM25</span></li>
+                <li><span>Model Context Protocol</span><span class="cap-note">MCP</span></li>
+                <li><span>LLM Providers &amp; Routing</span><span class="cap-note">OpenAI · Gemini</span></li>
+                <li><span>Guardrails &amp; DLP</span><span class="cap-note">Prompt Security</span></li>
+              </ul>
+            </div>
+
+            <div class="cap-group">
+              <h3>Enterprise &amp; Microsoft</h3>
+              <ul class="cap-list">
+                <li><span>Dynamics 365 CRM</span><span class="cap-note">Sales · CS</span></li>
+                <li><span>Power Platform &amp; CoE</span><span class="cap-note">Apps · Automate</span></li>
+                <li><span>Dataverse</span><span class="cap-note">Governance</span></li>
+                <li><span>SharePoint Online</span><span class="cap-note">SPFx · Fluent UI</span></li>
+                <li><span>Microsoft 365</span><span class="cap-note">Modernization</span></li>
+              </ul>
+            </div>
+
+            <div class="cap-group">
+              <h3>Engineering &amp; Data</h3>
+              <ul class="cap-list">
+                <li><span>Python &amp; FastAPI</span><span class="cap-note">AI Services</span></li>
+                <li><span>C# &amp; .NET</span><span class="cap-note">Enterprise APIs</span></li>
+                <li><span>TypeScript, React &amp; Next.js</span><span class="cap-note">Web Apps</span></li>
+                <li><span>Node.js &amp; REST APIs</span><span class="cap-note">Integrations</span></li>
+                <li><span>SQL Server &amp; PostgreSQL</span><span class="cap-note">Data Modeling</span></li>
+              </ul>
+            </div>
+
+            <div class="cap-group">
+              <h3>Cloud &amp; Delivery</h3>
+              <ul class="cap-list">
+                <li><span>Microsoft Azure</span><span class="cap-note">Cloud Platform</span></li>
+                <li><span>Google Cloud Platform</span><span class="cap-note">ACE Certified</span></li>
+                <li><span>Docker &amp; Observability</span><span class="cap-note">Prometheus</span></li>
+                <li><span>Git &amp; CI/CD Workflows</span><span class="cap-note">GitHub</span></li>
+                <li><span>Agile, SAFe &amp; Scrum</span><span class="cap-note">CSM®</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Quote & Current Focus -->
+    <section class="editorial-band" aria-label="Guiding philosophy and current focus">
+      <div class="container">
+        <figure class="quote-block reveal">
+          <blockquote>
+            “Great software isn’t measured by lines of code—it’s measured by the business problems it solves.”
+          </blockquote>
+          <figcaption>— Engineering ethos &amp; current build direction</figcaption>
+        </figure>
+
+        <div class="focus-strip reveal" aria-label="Current 2026 focus areas">
+          <div class="focus-item">
+            <span class="focus-tag">Building</span>
+            <span class="focus-title">AI Operations OS</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-tag">Active</span>
+            <span class="focus-title">Manufacturing Sales Copilot</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-tag">Exploring</span>
+            <span class="focus-title">Local AI Agent Frameworks</span>
+          </div>
+          <div class="focus-item">
+            <span class="focus-tag">Deepening</span>
+            <span class="focus-title">Distributed Systems &amp; K8s</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="section-index">05 / Contact</span>
+            <h2 class="contact-title">Let’s build something that lasts.</h2>
+            <p class="contact-lead">
+              Open to conversations around enterprise AI architecture, agentic automation, technical leadership, and collaborative product builds.
+            </p>
+            <div class="email-actions">
+              <a href="mailto:vijaykumar.ingle01@gmail.com" class="btn btn-primary" id="contact-email-link">
+                Send an Email
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-secondary" id="copy-email-btn">
+                Copy Email Address
+              </button>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-directory reveal" aria-label="Online profiles">
+            <a class="directory-row" href="https://github.com/vijaykumaringle" target="_blank" rel="noopener noreferrer">
+              <span class="directory-label">GitHub</span>
+              <span class="directory-handle">@vijaykumaringle ↗</span>
+            </a>
+            <a class="directory-row" href="https://www.linkedin.com/in/vijaykumaringle/" target="_blank" rel="noopener noreferrer">
+              <span class="directory-label">LinkedIn</span>
+              <span class="directory-handle">in/vijaykumaringle ↗</span>
+            </a>
+            <a class="directory-row" href="https://x.com/___vijaykumar" target="_blank" rel="noopener noreferrer">
+              <span class="directory-label">X / Twitter</span>
+              <span class="directory-handle">@___vijaykumar ↗</span>
+            </a>
+            <a class="directory-row" href="https://vingtech.in" target="_blank" rel="noopener noreferrer">
+              <span class="directory-label">Website</span>
+              <span class="directory-handle">vingtech.in ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>© <span id="current-year">2026</span> Vijaykumar Ingle · Pune, India</span>
+          <span>
+            Built with static HTML, CSS &amp; JS ·
+            <a href="Archive/index.html">Archive</a>
+          </span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

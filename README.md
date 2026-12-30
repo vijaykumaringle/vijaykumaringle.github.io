@@ -1,37 +1,29 @@
-# Portfolio Site Vision
+# vijaykumaringle.github.io
 
-## 🚀 Welcome to the Future
+Personal portfolio site for **Vijaykumar Ingle** — Principal Software Engineer & AI Systems Architect based in Pune, India.
 
-This repository represents a complete transformation of my digital presence. All previous code has been carefully **moved to the Archive folder** for historical reference and backup purposes.
+Live site: [https://vijaykumaringle.github.io](https://vijaykumaringle.github.io)
 
-## ✨ New Direction
+## What's Inside
 
-This site will be rebuilt as a **modern, futuristic portfolio and personal portal** that showcases:
+- **`index.html`** — Semantic HTML5 portfolio with SEO metadata, Open Graph tags, JSON-LD `Person` schema, and accessible navigation.
+- **`style.css`** — Custom Vanilla CSS design system featuring Dark (Warm Graphite) and Light (Editorial Linen) themes, responsive layouts, subtle surface grain, and Google Fonts (`Plus Jakarta Sans`, `Newsreader`, `JetBrains Mono`).
+- **`script.js`** — Lightweight, dependency-free JavaScript for:
+  - Persistent dark/light theme toggle (`localStorage` + `prefers-color-scheme`)
+  - Responsive mobile navigation drawer
+  - Active section scroll spy & reduced-motion-aware reveal animations
+  - Interactive project category filtering (`All`, `AI & Agents`, `Developer Tools`, `Enterprise`)
+  - One-click email copy with accessible status announcements
+  - Progressive GitHub API hydration for public repository count (with static fallback)
+- **`assets/`** — Local portrait avatar (`profile.jpg`) and monogram favicon (`favicon.svg`).
+- **`Archive/`** — Previous iteration preserved for historical reference.
 
-- 🎯 **Professional Experience** - Career highlights and expertise
-- 💻 **Technical Projects** - Innovative solutions and code craftsmanship  
-- 🌟 **Personal Brand** - Vision, values, and digital identity
-- 🔗 **Interactive Portal** - Seamless user experience with cutting-edge design
+## Local Preview
 
-## 📋 Development Plan
+No build step required. Serve the root directory with any static server:
 
-The rebuild process will involve:
+```bash
+python3 -m http.server 8080
+```
 
-1. **Content Collection** - Gathering information from LinkedIn and GitHub profiles
-2. **Modern Architecture** - Implementing contemporary web technologies
-3. **Futuristic Design** - Creating an immersive, forward-thinking interface
-4. **Performance Optimization** - Ensuring lightning-fast load times
-5. **Mobile-First Approach** - Responsive design for all devices
-
-## 🎨 Vision Statement
-
-*"Creating a digital experience that bridges professional excellence with innovative design, showcasing not just what I've built, but the future I'm building toward."*
-
----
-
-**Status:** 🔄 Under Development  
-**Architecture:** Modern Web Stack  
-**Design Philosophy:** Futuristic & Minimalist  
-**Launch Target:** Coming Soon
-
-> Previous codebase preserved in `/Archive` folder
+Then open `http://localhost:8080`.
